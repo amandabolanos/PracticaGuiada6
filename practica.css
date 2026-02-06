@@ -1,0 +1,17 @@
+a {
+    text-transform: uppercase;
+}
+
+h2 {
+    color: rgb(151, 154, 154);
+    font-family: 'Arial', sans-serif;
+    background-color: rgb(97, 30, 30);
+}
+
+footer a {
+    text-transform: lowercase;
+}
+
+a.test {
+    text-transform: lowercase;
+}

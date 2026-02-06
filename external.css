@@ -1,0 +1,12 @@
+h1{
+    color: rgb(119, 113, 74);
+    font-family: 'Courier New', Courier, monospace;
+}
+.miClase{
+    font-size: 20px;
+    color: rgb(61, 84, 59);
+}
+#numero{
+    font-weight: bold;
+    font-size: 20px;
+}
